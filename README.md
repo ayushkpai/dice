@@ -11,5 +11,6 @@
 - To run
 
     ```
+    clang++ main.cpp
     ./a.out
     ```
